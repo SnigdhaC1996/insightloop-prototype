@@ -1,0 +1,84 @@
+{
+  "themes": [
+    {
+      "theme_id": "t1",
+      "name": "Onboarding friction",
+      "description": "Users struggle to get started",
+      "rank": 0.88
+    },
+    {
+      "theme_id": "t2",
+      "name": "Quote hunting",
+      "description": "Hard to find verbatim evidence later",
+      "rank": 0.74
+    },
+    {
+      "theme_id": "t3",
+      "name": "Ad-hoc notes",
+      "description": "Docs/Notion scattered",
+      "rank": 0.66
+    }
+  ],
+  "insights": [
+    {
+      "insight_id": "i1",
+      "text": "Setup takes too long without guidance",
+      "severity": 4,
+      "persona": "Founder",
+      "confidence": 0.78,
+      "quotes": [
+        {
+          "text": "I spent hours setting it up before a board meeting.",
+          "start_ts": "12:03",
+          "end_ts": "12:08"
+        }
+      ],
+      "theme_id": "t1"
+    },
+    {
+      "insight_id": "i2",
+      "text": "Finding supporting quotes later is painful",
+      "severity": 5,
+      "persona": "PM",
+      "confidence": 0.82,
+      "quotes": [
+        {
+          "text": "Finding quotes later is painful; timestamps are missing.",
+          "start_ts": "08:15",
+          "end_ts": "08:22"
+        }
+      ],
+      "theme_id": "t2"
+    },
+    {
+      "insight_id": "i3",
+      "text": "Notes scattered across Docs and Notion",
+      "severity": 3,
+      "persona": "Founder",
+      "confidence": 0.75,
+      "quotes": [
+        {
+          "text": "We keep notes in Docs and Notion and lose track of them.",
+          "start_ts": "03:41",
+          "end_ts": "03:47"
+        }
+      ],
+      "theme_id": "t3"
+    },
+    {
+      "insight_id": "i4",
+      "text": "Sharing insights with stakeholders is slow",
+      "severity": 4,
+      "persona": "Founder",
+      "confidence": 0.77,
+      "quotes": [
+        {
+          "text": "Sharing a summary with investors takes forever.",
+          "start_ts": "10:10",
+          "end_ts": "10:18"
+        }
+      ],
+      "theme_id": "t1"
+    }
+  ]
+}
